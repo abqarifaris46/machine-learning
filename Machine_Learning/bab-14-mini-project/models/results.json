@@ -1,0 +1,197 @@
+{
+  "shape": [
+    7043,
+    21
+  ],
+  "dup": 0,
+  "missing_totalcharges": 11,
+  "churn_rate": 0.2653698707936959,
+  "churn_counts": {
+    "No": 5174,
+    "Yes": 1869
+  },
+  "describe": {
+    "tenure": {
+      "count": 7043.0,
+      "mean": 32.37,
+      "std": 24.56,
+      "min": 0.0,
+      "25%": 9.0,
+      "50%": 29.0,
+      "75%": 55.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "count": 7043.0,
+      "mean": 64.76,
+      "std": 30.09,
+      "min": 18.25,
+      "25%": 35.5,
+      "50%": 70.35,
+      "75%": 89.85,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "count": 7032.0,
+      "mean": 2283.3,
+      "std": 2266.77,
+      "min": 18.8,
+      "25%": 401.45,
+      "50%": 1397.48,
+      "75%": 3794.74,
+      "max": 8684.8
+    }
+  },
+  "outliers_iqr": {
+    "tenure": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 0
+  },
+  "split": [
+    5616,
+    1405
+  ],
+  "num_cols": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "n_services",
+    "avg_charge_per_month",
+    "charge_gap"
+  ],
+  "cat_cols": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "tenure_group"
+  ],
+  "table": [
+    {
+      "Model": "Logistic Regression",
+      "BestParams": {
+        "C": 10,
+        "penalty": "l2"
+      },
+      "CV_AUC": 0.8463,
+      "Accuracy": 0.7374,
+      "Precision": 0.5026,
+      "Recall": 0.7823,
+      "F1": 0.612,
+      "ROC_AUC": 0.8397,
+      "PR_AUC": 0.6395,
+      "F1_baseline": 0.6116,
+      "sec": 1.8
+    },
+    {
+      "Model": "Decision Tree",
+      "BestParams": {
+        "max_depth": 7,
+        "min_samples_leaf": 60
+      },
+      "CV_AUC": 0.8335,
+      "Accuracy": 0.7374,
+      "Precision": 0.5025,
+      "Recall": 0.8091,
+      "F1": 0.62,
+      "ROC_AUC": 0.8254,
+      "PR_AUC": 0.5983,
+      "F1_baseline": 0.494,
+      "sec": 4.7
+    },
+    {
+      "Model": "Random Forest",
+      "BestParams": {
+        "max_depth": null,
+        "min_samples_leaf": 10,
+        "n_estimators": 200
+      },
+      "CV_AUC": 0.848,
+      "Accuracy": 0.763,
+      "Precision": 0.5363,
+      "Recall": 0.7742,
+      "F1": 0.6337,
+      "ROC_AUC": 0.8439,
+      "PR_AUC": 0.6554,
+      "F1_baseline": 0.5907,
+      "sec": 67.3
+    },
+    {
+      "Model": "Gradient Boosting",
+      "BestParams": {
+        "learning_rate": 0.05,
+        "max_depth": 2,
+        "n_estimators": 200
+      },
+      "CV_AUC": 0.849,
+      "Accuracy": 0.8,
+      "Precision": 0.6619,
+      "Recall": 0.5,
+      "F1": 0.5697,
+      "ROC_AUC": 0.8412,
+      "PR_AUC": 0.6496,
+      "F1_baseline": 0.5601,
+      "sec": 47.0
+    }
+  ],
+  "best": "Random Forest",
+  "threshold": 0.36,
+  "t05": {
+    "threshold": 0.5,
+    "acc": 0.7629893238434163,
+    "prec": 0.5363128491620112,
+    "rec": 0.7741935483870968,
+    "f1": 0.6336633663366337,
+    "f2": 0.7111111111111111,
+    "cm": [
+      [
+        784,
+        249
+      ],
+      [
+        84,
+        288
+      ]
+    ]
+  },
+  "topt": {
+    "threshold": 0.36,
+    "acc": 0.6925266903914591,
+    "prec": 0.4584487534626039,
+    "rec": 0.8897849462365591,
+    "f1": 0.6051188299817185,
+    "f2": 0.748868778280543,
+    "cm": [
+      [
+        642,
+        391
+      ],
+      [
+        41,
+        331
+      ]
+    ]
+  },
+  "report_topt": "              precision    recall  f1-score   support\n\n    Bertahan       0.94      0.62      0.75      1033\n       Churn       0.46      0.89      0.61       372\n\n    accuracy                           0.69      1405\n   macro avg       0.70      0.76      0.68      1405\nweighted avg       0.81      0.69      0.71      1405\n",
+  "importance": {
+    "Contract": 0.0522,
+    "tenure": 0.0181,
+    "InternetService": 0.0147,
+    "tenure_group": 0.0095,
+    "TotalCharges": 0.0078,
+    "TechSupport": 0.0029,
+    "OnlineSecurity": 0.0029,
+    "PaymentMethod": 0.0018
+  }
+}

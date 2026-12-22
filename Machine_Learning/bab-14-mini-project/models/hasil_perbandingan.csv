@@ -1,0 +1,5 @@
+Model,BestParams,CV_AUC,Accuracy,Precision,Recall,F1,ROC_AUC,PR_AUC,F1_baseline,sec
+Logistic Regression,"{'C': 10, 'penalty': 'l2'}",0.8463,0.7374,0.5026,0.7823,0.612,0.8397,0.6395,0.6116,1.8
+Decision Tree,"{'max_depth': 7, 'min_samples_leaf': 60}",0.8335,0.7374,0.5025,0.8091,0.62,0.8254,0.5983,0.494,4.7
+Random Forest,"{'max_depth': None, 'min_samples_leaf': 10, 'n_estimators': 200}",0.848,0.763,0.5363,0.7742,0.6337,0.8439,0.6554,0.5907,67.3
+Gradient Boosting,"{'learning_rate': 0.05, 'max_depth': 2, 'n_estimators': 200}",0.849,0.8,0.6619,0.5,0.5697,0.8412,0.6496,0.5601,47.0
