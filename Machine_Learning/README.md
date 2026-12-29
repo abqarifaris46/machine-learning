@@ -8,4 +8,4 @@ Kumpulan tugas modul dan praktikum mata kuliah Machine Learning.
 
 > Tugas bab lain ditambahkan sebagai folder baru (`bab-05/`, `bab-06/`, dst.) dan barisnya diisi pada tabel di atas.
 
-**Penulis:** [Nama] · [NIM] · [Program Studi]
+**Penulis:** Faris Abqari · 202343500178 · Machine Learning
