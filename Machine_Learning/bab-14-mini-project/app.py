@@ -1,6 +1,7 @@
 """Aplikasi Streamlit - Prediksi Churn Pelanggan Telekomunikasi.
 Jalankan:  python -m streamlit run app.py
 """
+from pathlib import Path
 import joblib, pandas as pd, streamlit as st
 from features import add_features
 
@@ -8,7 +9,7 @@ st.set_page_config(page_title="Prediksi Churn Pelanggan", page_icon="📉", layo
 
 @st.cache_resource
 def load():
-    return joblib.load("models/best_model.joblib")
+    return joblib.load(Path(__file__).resolve().parent / "models" / "best_model.joblib")
 
 art = load(); model = art["model"]
 st.title("📉 Prediksi Churn Pelanggan Telekomunikasi")
